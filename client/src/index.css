@@ -1,0 +1,99 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f2f5;
+  background: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSF-IuLgmgZJ1ycxv9rqis9-B64heL49XT1eQ&s") no-repeat center center fixed;
+  background-size: cover;
+  color: #2c3e50;
+}
+
+input[type="text"], select {
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  padding: 10px;
+  font-size: 16px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+input[type="text"]:focus, select:focus {
+  border-color: #2980b9;
+}
+
+button {
+  background-color: #27ae60;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  padding: 10px 20px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #219150;
+}
+
+.selected-ingredient {
+  background-color: #2980b9;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  cursor: pointer;
+  user-select: none;
+  margin-right: 8px;
+  margin-bottom: 8px;
+  display: inline-block;
+}
+
+.recipe-card {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+.loading, .error, .no-recipes {
+  text-align: center;
+  font-weight: 600;
+}
+
+.loading {
+  color: #2980b9;
+}
+
+.error {
+  color: red;
+}
+
+.no-recipes {
+  font-style: italic;
+  color: #7f8c8d;
+}
+
+/* Responsive design for mobile devices */
+@media (max-width: 600px) {
+  input[type="text"], select, button {
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+  }
+
+  .selected-ingredient {
+    display: block;
+    margin-right: 0;
+  }
+
+  .recipe-card {
+    padding: 10px;
+    margin-bottom: 15px;
+  }
+
+  img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+  }
+}
